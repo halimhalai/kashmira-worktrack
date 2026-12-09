@@ -9,8 +9,8 @@ A business management system built for a growing business. It brings employees, 
 ![Production logs](screenshots/worktrack-1.jpg)
 *Production logs*
 
-![Task realisation](screenshots/worktrack-2.jpg)
-*Task realisation*
+![Task finalization and costing](screenshots/worktrack-2.jpg)
+*Task finalization: material, overheads and cost per piece for a production order*
 
 ## Why I built it
 
@@ -21,7 +21,9 @@ As a business grows, employee details, product information, prices and day-to-da
 - Employee management and tracking
 - Product and inventory records
 - Product pricing management
-- Work allocation and monitoring, with production logs
+- Work allocation and monitoring, with production logs (base hours, overtime, duration per task)
+- Costing: material, overheads and labour rolled into a cost per piece
+- Salary and reports
 - One central place for business data
 - Organised reports and record keeping
 - Built so new modules can be added as the business grows
@@ -33,9 +35,10 @@ flowchart LR
     E[Employees] --> W[Work allocation]
     P[Products and pricing] --> W
     W --> L[Production logs]
-    L --> T[Task realisation]
+    L --> C[Task finalization and costing]
+    L --> S[Salary]
     L --> R[Reports]
-    T --> R
+    C --> R
 ```
 
 ## What changed for the business
